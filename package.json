@@ -28,7 +28,7 @@
     "node-pty": "^1.1.0",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
-    "ws": "^8.18.0",
+    "ws": "^8.23.0",
     "zwave-js": "15.29.0"
   },
   "devDependencies": {
